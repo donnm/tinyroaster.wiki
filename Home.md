@@ -6,6 +6,12 @@ This page contains additional information and photos of the tinyroaster.
 
 From left to right: Switch SW1 power on/off, potentiometer for user input, switch SW2 heater override
 
+## LCD display format
+
+`Line 0: H/h - heater on/off; Mode; Current temp; (Target temp)`
+
+`Line 1: 0-9 - fan speed; Stage/status information; Time (seconds)`
+
 ## Photos
 
 ### LCD display and controls
